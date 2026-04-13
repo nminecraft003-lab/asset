@@ -1,0 +1,5 @@
+{
+  "japanese_easy": { "size_mb": 2.1, "tts_included": false },
+  "spanish_easy":  { "size_mb": 1.9, "tts_included": false },
+  "korean_easy":   { "size_mb": 2.0, "tts_included": false }
+}
